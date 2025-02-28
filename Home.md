@@ -9,9 +9,10 @@ Konwencja pracy:
 - Po przesunięciu do "Done" branch z danym *issue* może po 2 dniach roboczych zostać usunięty
 
 Priorytety:
-- Wybieramy najpierw te z największym priorytetem: P0>P1>P2>x
+- Wybieramy najpierw te *issue*s z największym priorytetem: P0>P1>P2>x
+- W "Backlog"u są nadawane priorytety i przypisywane osoby, więc w nim poniższe zasady priorytetów nie obowiązują
 - Znaczenie:
-  - P0 - należy skończyć przed innymi, lepiej nie robić innych bez zrobionego danego *issue*
+  - P0 - ukończenie tego *issue* jest niezbędne, aby pracować nad innym *issue*s (musi być wykonany jak najszybciej, aby nie opóźniać pracy zespołu)
   - P1 - wysoki priorytet
   - P2 - niski priorytet
-  - x - brak ustawionego priorytetu, opcjonalne (opcjonalność nie obowiązuje jeżeli *issue* jest w "Backlog"u, ponieważ w nim są dopiero nadawane priorytety i przypisywane osoby)
+  - x - brak ustawionego priorytetu, *issue* jest opcjonalne
