@@ -12,7 +12,7 @@ Priorytety:
 - Wybieramy najpierw te *issue*s z największym priorytetem: P0>P1>P2>x
 - W "Backlog"u są nadawane priorytety i przypisywane osoby, więc w nim poniższe zasady priorytetów nie obowiązują
 - Znaczenie:
-  - P0 - ukończenie tego *issue* jest niezbędne, aby pracować nad innym *issue*s (musi być wykonany jak najszybciej, aby nie opóźniać pracy zespołu)
+  - P0 - ukończenie tego *issue* jest niezbędne, aby pracować nad innymi *issue*s (musi być wykonany jak najszybciej, aby nie opóźniać pracy zespołu)
   - P1 - wysoki priorytet
   - P2 - niski priorytet
   - x - brak ustawionego priorytetu, *issue* jest opcjonalne
