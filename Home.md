@@ -1,6 +1,6 @@
 Konwencja pracy:
 - Zabieramy się za zadania z issues, jeżeli nie ma danego zadania, to dodajemy
-- Tworzymy nowy branch o `nazwie tdm_i<id danego issue>`, przykładowo gdyby był stworzony branch dla "Stworzenie wiki" zostałby nazwany `tdm_i26` ponieważ jego id to `#26`
+- Tworzymy nowy branch o nazwie `tdm_i<id danego issue>`, przykładowo gdyby był stworzony branch dla "Stworzenie wiki" zostałby nazwany `tdm_i26` ponieważ jego id to `#26`
 - Można dopisać krótką nazwę do nazwy branch'a tak by był łatwiej rozpoznawalny bez patrzenia na id np. `tdm_i26_wiki`
 - Po wybraniu *issue* nad którym będziemy pracować (bierzemy z kolumny "Ready") przenosimy go do "In progress"
 - Gdy wykonamy i sprawdzimy, że dany *issue* został rozwiązany, przenosimy go do "In review"
