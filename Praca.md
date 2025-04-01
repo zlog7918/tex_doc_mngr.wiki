@@ -4,10 +4,10 @@
 - Można dopisać krótką nazwę do nazwy branch'a tak by był łatwiej rozpoznawalny bez patrzenia na id np. `tdm_i26_wiki`
 - Po wybraniu *issue* nad którym będziemy pracować (bierzemy z kolumny "Ready") przenosimy go do "In progress" oraz podłączamy *issue* do uprzednio stworzonego *branch*a
 - Gdy wykonamy i sprawdzimy, że dany *issue* został rozwiązany, przenosimy go do "In review"
-- By przenieść z "In review" potrzebne jest zaangażowanie innej osoby, która może wprowadzić zmiany, cofnąć do "In progress" lub zaakceptować przenosząc do "To merge"
-- W "To merge" osoba, która zajmowała się danym *issue* wykonuje merge i upewnia się, że wszystko działa, po sprawdzeniu przesuwa *issue* do "Done"
+- By przenieść z "In review" potrzebne jest zaangażowanie innej osoby, która może wprowadzić zmiany, cofnąć do "In progress" lub zaakceptować przenosząc do "Done"
+- W "Done" osoba, która zajmowała się danym *issue* wykonuje merge i upewnia się, że wszystko działa, po sprawdzeniu przesuwa *issue* do "Merged"
 - Jeżeli coś nie działa *issue* wraca do "In progress"
-- Po przesunięciu do "Done" branch z danym *issue* może po 2 dniach roboczych zostać usunięty
+- Po przesunięciu do "Merged" branch z danym *issue* może po 2 dniach roboczych zostać usunięty
 
 ## Priorytety:
 - Wybieramy najpierw te *issue*s z największym priorytetem: P0>P1>P2>x
@@ -19,4 +19,4 @@
   - x - brak ustawionego priorytetu, *issue* jest opcjonalne
 
 ## Wersja dokumentu
-ver: 1.1
+ver: 1.2
